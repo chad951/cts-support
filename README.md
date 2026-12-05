@@ -14,8 +14,8 @@ We usually reply within 1–2 business days.
 - Account login issues
 - Feature requests
 
--- Privacy Policy
-No personal information is collected from any of our applications at this time.
+## Privacy Policy
+- No personal information is collected from any of our applications at this time.
 
 ---
 © 2026 Main Control / CorTek Solutions LLC
